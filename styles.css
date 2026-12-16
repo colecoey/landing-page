@@ -1,9 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    
+}
+.header,
+.hero,
+.footer {
+ background-color: #1F2937;
+}
 
 .header {
- display: flex;
- background-color: #1F2937;
+
 }
 
 .logo {
@@ -13,4 +24,43 @@
 
 .links {
 
+}
+
+.hero {
+
+}
+
+.hero-header {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.hero-sub,
+.links {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.hero-sub {
+
+}
+
+.hero-btn,
+.ad {
+    background-color: #3882F6;
+}
+
+.r-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
 }
