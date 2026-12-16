@@ -53,6 +53,8 @@ a {
     justify-self: center;
     width: 500px;
     height: auto;
+    border: 12px solid #222;
+    border-radius: 8px;
 }
 
 
@@ -89,18 +91,42 @@ a {
 
 
 
+.random-section {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
 
-
-
-
-
-
+.r-main {
+    display: flex;
+    justify-content: center;
+}
 
 .r-header {
+    display: flex;
+    justify-content: center;
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 .quote {
     display: flex;
@@ -111,9 +137,7 @@ a {
     font-style: italic;
 }
 
-.random-section {
-    display: flex;
-}
+
 
 .footer{
     display: flex;
