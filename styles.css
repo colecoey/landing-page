@@ -4,17 +4,18 @@
     font-family: 'Roboto', sans-serif;
 }
 body {
+    min-height: 100vh;
+    margin: 0;
     display: flex;
     flex-direction: column;
 }
 .container {
+    background-color: #1F2937;
+    padding-left: 150px;
+    padding-right: 150px;
     display: flex;
     flex-direction: column;
-}
-.header,
-.hero,
-.footer {
- background-color: #1F2937;
+    flex: 1;
 }
 
 .header {
@@ -33,6 +34,7 @@ body {
     list-style-type: none;
     margin: 0;
     padding: 0;
+    align-items: center;
 }
 
 a {
@@ -48,11 +50,12 @@ a {
 }
 
 .hero-img {
-    display: flex;
     align-self: flex-end;
     justify-self: center;
-    
+    width: 400px;
+    height: auto;
 }
+
 
 .hero-header {
     font-size: 48px;
@@ -67,7 +70,7 @@ a {
 }
 
 .hero-sub {
-
+    display: flex;
 }
 
 .hero-btn,
@@ -104,4 +107,8 @@ a {
 
 .random-section {
     display: flex;
+}
+
+.footer{
+    background-color: #1F2937;
 }
