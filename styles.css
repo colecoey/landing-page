@@ -79,7 +79,8 @@ a {
 }
 
 .hero-btn,
-.ad {
+.ad-btn,
+.banner {
     background-color: #3882F6;
 }
 
@@ -125,6 +126,7 @@ a {
     min-width: 0;
     height: auto;
     border-radius: 8px;
+    border: 8px solid #222;
 }
 
 .card-sub {
@@ -134,24 +136,17 @@ a {
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 .quote {
     display: flex;
     background-color: #E5E7EB;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
 }
 
+.q-main {
+    width: 400px;
+}
 .quote-text {
     font-size: 36px;
     color: #1F2937;
@@ -160,11 +155,60 @@ a {
 }
 
 .quote-author {
+    display: flex;
     font-size: 24px;
     color: #1F2937;
     font-weight: 900;
-
+    margin: 0;
 }
+
+
+
+
+.ad {
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+}
+
+.banner {
+    display: flex;
+    width: 800px;
+    border-radius: 8px;
+    justify-content: space-around;
+}
+
+.b-main {
+    display: flex;
+    flex-direction: column;
+}
+
+.banner-header {
+    color:#E5E7EB;
+}
+
+.banner-sub {
+    color:#E5E7EB;
+}
+
+.ad-btn-container {
+    display: flex;
+    align-self: center;
+}
+
+.ad-btn {
+    color:#E5E7EB;
+    border: 2px solid #F9FAF8;
+    border-radius: 6px;
+    padding: 5px 20px;
+}
+
+
+
+
+
+
+
 
 
 .footer{
