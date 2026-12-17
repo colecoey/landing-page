@@ -188,10 +188,13 @@ a {
 
 .banner-header {
     color:#E5E7EB;
+    margin: 10px;
 }
 
 .banner-sub {
     color:#E5E7EB;
+    margin: 10px;
+    margin-top: 2px;
 }
 
 .ad-btn-container {
