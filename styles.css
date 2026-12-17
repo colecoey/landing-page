@@ -150,12 +150,21 @@ a {
 .quote {
     display: flex;
     background-color: #E5E7EB;
+}
+
+.quote-text {
     font-size: 36px;
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
 }
 
+.quote-author {
+    font-size: 24px;
+    color: #1F2937;
+    font-weight: 900;
+
+}
 
 
 .footer{
