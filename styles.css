@@ -13,6 +13,7 @@ body {
     background-color: #1F2937;
     padding-left: 150px;
     padding-right: 150px;
+    padding-bottom: 50px;
     display: flex;
     flex-direction: column;
     flex: 1;
@@ -100,6 +101,8 @@ a {
 .r-main {
     display: flex;
     justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
 .r-header {
@@ -110,6 +113,14 @@ a {
     font-weight: 900;
 }
 
+.run,
+.tj {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    min-width: 0;
+    width: 150px;
+    height: auto;
+}
 
 
 
